@@ -29,5 +29,7 @@
 | ファイル | 内容 |
 | --- | --- |
 | movie/emue-film.mp4 | 15秒のブランド動画（EAT / WEAR / MOVE → ロゴ、1920×1080） |
-| movie/emue-hero-1080.mp4 | HERO背景用（文字なし・最後にロゴ、1920×1080） |
-| assets/emue-hero.mp4 | サイトで再生しているHERO背景（1280×720・軽量版） |
+| movie/emue-hero-1080.mp4 | PCのHERO背景のフル解像度版（文字なし・最後にロゴ、1920×1080） |
+| movie/emue-hero-vertical-1080.mp4 | スマホのHERO背景のフル解像度版（文字なし・最後にロゴ、1080×1920） |
+| assets/emue-hero.mp4 | PCで再生しているHERO背景（1280×720・軽量版） |
+| assets/emue-hero-vertical.mp4 | スマホで再生しているHERO背景（720×1280・軽量版） |
